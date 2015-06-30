@@ -2,11 +2,11 @@
 
 -[[Air Nail Guns|Nail Guns]]
 
--Air Stapler
+-[[Air Stapler|Air Stapler]]
 
--Corded Drills
+-[[Corded Drills|Corded Drills]]
 
--Cordless Drills
+-[[Cordless Drills|Cordless Drills]]
 
 -Cordless Drivers
 
