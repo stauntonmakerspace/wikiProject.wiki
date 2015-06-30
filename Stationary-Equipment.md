@@ -1,6 +1,6 @@
 #Stationary Equipment
 
--Dust Collector
+-[[Dust Collector|Dust-Collector]]
 
 -Thickness Planer
 
