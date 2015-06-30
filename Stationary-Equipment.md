@@ -2,7 +2,7 @@
 
 -[[Dust Collector|Dust-Collector]]
 
--Thickness Planer
+-[[Thickness Planer|Thickness-Planer]]
 
 -Router Table
 
