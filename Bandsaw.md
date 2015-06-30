@@ -1,3 +1,5 @@
+#WS-04. Bandsaw
+
 Brand: Grizzly G0555
 
 Manual location: [Virtual](http://cdn0.grizzly.com/manuals/g0555p_m.pdf) and physical
