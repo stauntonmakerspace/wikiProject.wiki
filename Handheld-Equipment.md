@@ -12,10 +12,10 @@
 
 -[[Plate (Biscuit) Joiner|Joiner]]
 
--Hand-held Planers
+-[[Hand-held Planers|Planers]]
 
--Routers
+-[[Routers|Routers]]
 
--Sanders
+-[[Sanders|Sanders]]
 
--Saws
+-[[Saws|Saws]]
