@@ -4,9 +4,9 @@
 
 -[[Thickness Planer|Thickness-Planer]]
 
--Router Table
+-[[Router Table|Router-Table]]
 
--Bandsaw
+-[[Bandsaw|Bandsaw]]
 
 -Sander, Spindle/Belt
 
