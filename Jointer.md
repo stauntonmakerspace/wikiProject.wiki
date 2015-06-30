@@ -1,0 +1,25 @@
+#WS-07. Jointer
+
+Brand: Craftsman 113.206931
+
+Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/sears/113206931.html) and physical
+
+
+
+**Before you start:**
+
+•	Never run planer/jointer without the guard on top!
+
+•	Always use push blocks to push stock through
+
+•	Run stock through so wheel goes with grain, but biting INTO slope (NOT with slope)
+
+
+
+**When you’re done:**
+
+
+**People cleared to use:**
+
+
+**People cleared to train:**
