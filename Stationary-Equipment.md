@@ -8,7 +8,7 @@
 
 -[[Bandsaw|Bandsaw]]
 
--Sander, Spindle/Belt
+-[[Sander, Spindle/Belt|Spindle-Sander]]
 
 -Sander, Disc/Belt
 
