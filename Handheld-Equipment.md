@@ -1,6 +1,6 @@
 #Handheld Equipment
 
--Air Nail Guns
+-[[Air Nail Guns|Nail Guns]]
 
 -Air Stapler
 
