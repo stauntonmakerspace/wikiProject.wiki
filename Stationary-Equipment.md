@@ -20,12 +20,12 @@
 
 -[[Drill Press, Bench Mount|Bench Mount]]
 
--Table Saw
+-[[Table Saw|Table-Saw]]
 
--Compressor
+-[[Compressor|Compressor]]
 
--Vacuums
+-[[Vacuums|Vacuums]]
 
--Pocket Mortise Jig
+-[[Pocket Mortise Jig|Jig]]
 
--CNC Router
+-[[CNC Router|CNC Router]]
