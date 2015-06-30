@@ -16,6 +16,8 @@
 
 -[[Routers|Routers]]
 
+-[[Router Tables|Router Tables]]
+
 -[[Sanders|Sanders]]
 
 -[[Saws|Saws]]
