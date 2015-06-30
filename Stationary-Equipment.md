@@ -10,9 +10,9 @@
 
 -[[Sander, Spindle/Belt|Spindle-Sander]]
 
--Sander, Disc/Belt
+-[[Sander, Disc/Belt|Disc-Sander]]
 
--Jointer
+-[[Jointer|Jointer]]
 
 -Compound Miter Saws
 
