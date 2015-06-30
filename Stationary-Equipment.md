@@ -14,11 +14,11 @@
 
 -[[Jointer|Jointer]]
 
--Compound Miter Saws
+-[[Compound Miter Saws|Compound Miter Saws]]
 
--Drill Press, Floor Mount
+-[[Drill Press, Floor Mount|Floor Mount]]
 
--Drill Press, Bench Mount
+-[[Drill Press, Bench Mount|Bench Mount]]
 
 -Table Saw
 
