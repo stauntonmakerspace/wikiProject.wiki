@@ -8,9 +8,9 @@
 
 -[[Cordless Drills|Cordless Drills]]
 
--Cordless Drivers
+-[[Cordless Drivers|Cordless Drivers]]
 
--Plate (Biscuit) Joiner
+-[[Plate (Biscuit) Joiner|Joiner]]
 
 -Hand-held Planers
 
