@@ -1,0 +1,21 @@
+#WS-05. Spindle/Belt Sander
+
+Brand: Rigid EB44241
+
+Manual location: Virtual and physical
+(dark blue binder)
+
+**Before you start:**
+
+•	Use eraser to clean belt
+
+•	Turn on dust collector before sanding!
+
+
+**When you’re done:**
+
+
+**People cleared to use:**
+
+
+**People cleared to train:**
