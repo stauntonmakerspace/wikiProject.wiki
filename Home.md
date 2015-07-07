@@ -5,3 +5,5 @@ Here you will find information on what equipment we have, proper usage, links to
 [[Woodworking|Woodworking-Equipment]]
 
 [[3D Printing|3D Printing]]
+
+![Logo](https://www.dropbox.com/s/l91d7w6u1wyuehs/logo.png?raw=1)
