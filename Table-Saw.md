@@ -1,5 +1,7 @@
 #WS-12. Table Saw
 
+![Craftsman Table Saw](https://www.dropbox.com/s/r63mcaev12tb24q/Table%20Saw.JPG?raw=1)
+
 Brand: Crafstman 152.221140
 
 Manual location: [Virtual](http://www.manualslib.com/manual/493877/Craftsman-152-221140.html) and physical (Also in blue binder)
