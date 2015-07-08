@@ -1,6 +1,6 @@
 #WS-02. Thickness Planer
 
-
+![Thickness Planer](https://www.dropbox.com/s/rkh4lhewuyhmsmm/Thickness%20Planer.JPG?raw=1)
 
 Brand: Jet Shendian Electric PS-018
 
