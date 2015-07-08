@@ -1,5 +1,7 @@
 #WS-07. Jointer
 
+![Craftsman Jointer](https://www.dropbox.com/s/hlozecwx5ch7mbb/Jointer%20-%20Craftsman.JPG?raw=1)
+
 Brand: Craftsman 113.206931
 
 Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/sears/113206931.html) and physical
