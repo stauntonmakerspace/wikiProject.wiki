@@ -1,5 +1,7 @@
 #WS-08. Compound Miter Saw
 
+![Hitachi Compound Miter Saw](https://www.dropbox.com/s/2a8fpq3eeeqiqf6/Compound%20Miter%20Saw.JPG?dl=0)
+
 Brand: Hitachi C 12FDH
 
 Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LDH_OM.pdf ) and physical
