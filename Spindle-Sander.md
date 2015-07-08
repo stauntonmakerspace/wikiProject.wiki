@@ -1,5 +1,7 @@
 #WS-05. Spindle/Belt Sander
 
+![Sander, Spindle/Belt](https://www.dropbox.com/s/yhlxap5z3nwcvqb/Spindle%20Belt%20Sander.JPG?raw=1)
+
 Brand: Rigid EB44241
 
 Manual location: Virtual and physical
