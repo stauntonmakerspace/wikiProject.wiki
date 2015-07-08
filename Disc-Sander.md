@@ -1,6 +1,6 @@
 #WS-06. Sander, Disc/Belt
 
-![Sander, Disc/Belt](https://www.dropbox.com/s/4n8sqkelw3i41n3/Disc%20Belt%20Sander.JPG?dl=0)
+![Sander, Disc/Belt](https://www.dropbox.com/s/4n8sqkelw3i41n3/Disc%20Belt%20Sander.JPG?raw=1)
 
 Brand: Delta 31-695
 
