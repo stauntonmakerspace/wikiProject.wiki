@@ -1,5 +1,6 @@
 #WS-03. Router Table
 
+![Router Table](https://www.dropbox.com/s/huhrixhrzp7sqen/Router%20Table%20-%20Bench%20Dog.JPG?raw=1)
 
 Brand: Bench Dog Pro Fence
 
