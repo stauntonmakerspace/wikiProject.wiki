@@ -1,6 +1,6 @@
 #WS-16. Pocket Mortise Jig
 
-Brand:
+Brand: Creg
 
 Manual location: Virtual and physical
 
