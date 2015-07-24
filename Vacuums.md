@@ -1,6 +1,6 @@
 #WS-14. Vacuum
 
-Brand:
+Brand: Shopvac
 
 Manual location: Virtual and physical
 
@@ -10,6 +10,7 @@ Manual location: Virtual and physical
 
 **When you’re done:**
 
+Clean stream (washable) filter
 
 **People cleared to use:**
 
