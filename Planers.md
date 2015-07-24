@@ -7,3 +7,6 @@ Brand: Bosch
 #WH-15.	Hand-held Planer	
 
 Brand: Ryobi 
+
+
+[[Back|Handheld-Equipment]]
