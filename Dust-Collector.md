@@ -1,5 +1,7 @@
 #WS-01. Dust Collector
 
+![Pioneer Dust Collector](https://www.dropbox.com/s/arpe31xpsa2vryj/Pioneer%20Dust%20Collector.JPG?raw=1)
+
 Brand: Pioneer (PNR SDC-2041K)
 
 Manual location: virtual and physical (Stationary Power Tools Binder, WS-01)
