@@ -5,11 +5,11 @@
 Brand: Grizzly G0555
 
 Manual location: [Virtual](http://cdn0.grizzly.com/manuals/g0555p_m.pdf) and physical
-(dark blue binder)
+(Stationary Power Tools Binder, WS-04)
 
 **Before you start:**
 
-•	Lower foot lift wheel gently - if it drops abruptly, you’ll need to relevel the platform
+•	Lower foot lift wheel gently - if it drops abruptly, you’ll need to re-level the platform
 
 •	Adjust position of blade band so it runs right down center of wheel
 
@@ -34,6 +34,10 @@ Manual location: [Virtual](http://cdn0.grizzly.com/manuals/g0555p_m.pdf) and phy
 
 **People cleared to train:**
 
+
+
+**Other resources:**
+*The Bandsaw Book* by Lonnie Bird. (WS-04B? Label manual as WS-04A and this as B?)
 
 [[Back|Stationary-Equipment]]
 
