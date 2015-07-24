@@ -31,5 +31,5 @@
 -[[CNC Router|CNC Router]]
 
 
-[[<--Back to Woodworking Equipment|Woodworking-Equipment]]
+[[Back to Woodworking Equipment|Woodworking-Equipment]]
 
