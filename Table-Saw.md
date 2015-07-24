@@ -32,3 +32,7 @@ Manual location: [Virtual](http://www.manualslib.com/manual/493877/Craftsman-152
 
 
 **People cleared to train:**
+
+
+[[Back|Stationary-Equipment]]
+
