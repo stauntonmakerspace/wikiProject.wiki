@@ -25,3 +25,7 @@ Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/sears/
 
 
 **People cleared to train:**
+
+
+[[Back|Stationary-Equipment]]
+
