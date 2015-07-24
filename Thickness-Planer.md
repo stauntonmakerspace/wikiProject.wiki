@@ -2,11 +2,10 @@
 
 ![Thickness Planer](https://www.dropbox.com/s/rkh4lhewuyhmsmm/Thickness%20Planer.JPG?raw=1)
 
-Brand: Jet Shendian Electric PS-018
+Brand: Jet 16" Jet JWP-16OS Planer (Shendian Electric PS-018)
 
 
-Manual location: Virtual and physical
-(Rigid manual in dark blue binder. Wrong brand/model?)
+Manual location: Virtual and physical (Stationary Power Tools Binder, WS-02)
 
 
 **Before you start:**
@@ -31,3 +30,6 @@ Manual location: Virtual and physical
 
 
 **People cleared to train:**
+
+
+[[Back|Stationary-Equipment]]
