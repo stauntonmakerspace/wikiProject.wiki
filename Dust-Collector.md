@@ -1,13 +1,13 @@
 #WS-01. Dust Collector
 
-Brand: Pioneer
+Brand: Pioneer (PNR SDC-2041K)
 
-Manual location: virtual and physical
+Manual location: virtual and physical (Stationary Power Tools Binder, WS-01)
 
 
 **Before you start:**
 
-*  Give top filter a pat to shake down any loose dust
+•	Give top filter a pat to shake down any loose dust
 
 •	Open only one valve at a time when using attached machine
 
@@ -16,7 +16,10 @@ Manual location: virtual and physical
 
 **When you’re done:**
 
-* Empty when 3/4 full
+•	Empty when 3/4 full. When cleaning collection bags, wear a dust mask.
+
+•	To avoid accidental starting, unplug power cord before changing or cleaning filter/dust bag or chip bag.
+
 
 
 **People cleared to use:**
