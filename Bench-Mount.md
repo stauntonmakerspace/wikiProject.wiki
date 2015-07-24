@@ -12,7 +12,7 @@ Manual location: Virtual and physical
 **When you’re done:**
 
 
-**People cleared to use:*
+**People cleared to use:**
 
 
 **People cleared to train:**
