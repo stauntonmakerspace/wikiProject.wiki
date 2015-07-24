@@ -15,11 +15,16 @@ Manual location: [Virtual](https://cdn2.ridgid.com/resources/media?countrycode=U
 
 **When you’re done:**
 
+•	Before leaving the sander, turn switch off. Don’t leave tool until the unit comes to a complete stop.
+
 
 **People cleared to use:**
 
 
 **People cleared to train:**
+
+
+
 
 
 [[Back|Stationary-Equipment]]
