@@ -4,8 +4,7 @@
 
 Brand: Rigid EB44241
 
-Manual location: Virtual and physical
-(dark blue binder)
+Manual location:  and physical (Stationary Power Tools Binder, WS-05)
 
 **Before you start:**
 
