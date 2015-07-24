@@ -16,3 +16,7 @@ Loading filament
 1. Thinner filament (1.75)
 
 2. Make sure screws aren't too tight
+
+
+
+[[Back to 3D Printing|3D-Printing]]
