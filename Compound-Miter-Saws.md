@@ -9,6 +9,7 @@ Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LD
 
 
 **Before you start:**
+
 •	Make sure the trigger switch is turned off
 
 •	Check the saw blade for visible defects and confirm the saw blade is attached securely
