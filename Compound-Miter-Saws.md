@@ -29,7 +29,9 @@ Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LD
 
 #WS-09. Compound Miter Saw
 
-Brand: Delta or DeWalt? Delta MS275 manual in blue binder
+![DeWalt Compound Miter Saw](https://www.dropbox.com/s/c8v1rgkyygcbjaq/DeWalt%20Compound%20Miter%20Saw.JPG?raw=1)
+
+Brand: DeWalt DW718 12” Double Bevel Sliding Compound Miter Saw
 
 Manual location: [Virtual](https://drive.google.com/open?id=0B0f947hi2Ebvd1Q3eXZnMlROazg ) and physical (Stationary Power Tools Binder, WS-09)
 
