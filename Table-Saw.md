@@ -4,7 +4,7 @@
 
 Brand: Crafstman 152.221140
 
-Manual location: [Virtual](http://www.manualslib.com/manual/493877/Craftsman-152-221140.html) and physical (Also in blue binder)
+Manual location: [Virtual](http://www.manualslib.com/manual/493877/Craftsman-152-221140.html) and physical (Stationary Power Tools Binder, WS-12)
 
 **Before you start:**
 
