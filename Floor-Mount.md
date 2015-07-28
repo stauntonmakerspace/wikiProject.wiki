@@ -1,4 +1,4 @@
-#WS-10. Drill Press, Floor Mount
+#WS-10. Drill Press, Floor Mount, 15"
 
 ![Drill Press, Floor Mount](https://www.dropbox.com/s/iyggvd2xkn95gyj/Rigid%20Floor%20Mount%20Drill%20Press.JPG?raw=1)
 
