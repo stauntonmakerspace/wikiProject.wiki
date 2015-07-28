@@ -4,7 +4,7 @@
 
 Brand: Craftsman 113.206931
 
-Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/sears/113206931.html) and physical
+Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/sears/113206931.html) and physical (Stationary Power Tools Binder, WS-07)
 
 
 
