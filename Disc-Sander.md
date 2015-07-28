@@ -4,7 +4,7 @@
 
 Brand: Delta 31-695
 
-Manual location: Virtual and physical (Stationary Power Tools Binder, WS-06)
+Manual location: [Virtual](http://www.manualslib.com/manual/37630/Delta-31-695.html) and physical (Stationary Power Tools Binder, WS-06)
 
 **Before you start:**
 
