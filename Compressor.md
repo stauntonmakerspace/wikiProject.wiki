@@ -19,5 +19,8 @@ Manual location: [Virtual](http://www.homedepot.com/catalog/pdfImages/ab/abcb640
 **People cleared to train:**
 
 
+Contains (links to Air Nail Guns, Air Staplers)???
+
+
 [[Back|Stationary-Equipment]]
 
