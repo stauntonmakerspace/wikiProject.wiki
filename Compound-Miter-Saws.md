@@ -4,11 +4,18 @@
 
 Brand: Hitachi C 12FDH
 
-Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LDH_OM.pdf ) and physical
+Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LDH_OM.pdf ) and physical (Stationary Power Tools Binder, WS-08)
 
 
 
 **Before you start:**
+•	Make sure the trigger switch is turned off
+
+•	Check the saw blade for visible defects and confirm the saw blade is attached securely
+
+•	Check the lower guard for proper operation
+
+•	Confirm the position of the spindle lock before using
 
 
 **When you’re done:**
@@ -41,5 +48,4 @@ Manual location: Virtual and physical
 
 
 [[Back|Stationary-Equipment]]
-
 
