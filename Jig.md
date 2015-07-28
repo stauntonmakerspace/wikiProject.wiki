@@ -1,8 +1,8 @@
 #WS-16. Pocket Mortise Jig
 
-Brand: Creg
+Brand: Kreg
 
-Manual location: Virtual and physical
+Manual location: Virtual and physical (Stationary Power Tools Binder, WS-16)
 
 
 **Before you start:**
