@@ -49,7 +49,7 @@ Feather-loc
 
 •	Put router wrench back in holder on right side of cabinet
 
-•	Use I-Box for box joints
+•	Use I-Box for box joints (Brand/manual: Incra. Does this need to be separately catalogued?) 
 
 
 **People cleared to use:**
