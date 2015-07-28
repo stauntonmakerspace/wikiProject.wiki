@@ -4,13 +4,14 @@
 
 Brand: Delta 31-695
 
-Manual location: Virtual and physical
-(dark blue binder)
+Manual location: Virtual and physical (Stationary Power Tools Binder, WS-06)
 
 **Before you start:**
 
 
 **When you’re done:**
+
+•	When the machine is not in use, the switch should be locked in the “OFF” position.
 
 
 **People cleared to use:**
