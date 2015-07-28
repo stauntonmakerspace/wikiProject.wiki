@@ -31,7 +31,7 @@ Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LD
 
 Brand: Delta or DeWalt? Delta MS275 manual in blue binder
 
-Manual location: Virtual and physical
+Manual location: [Virtual](https://drive.google.com/open?id=0B0f947hi2Ebvd1Q3eXZnMlROazg ) and physical (Stationary Power Tools Binder, WS-09)
 
 
 **Before you start:**
