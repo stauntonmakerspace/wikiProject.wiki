@@ -27,5 +27,7 @@ Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/sears/
 **People cleared to train:**
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Compound Miter Saws]]
 
