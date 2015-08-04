@@ -9,4 +9,6 @@ Brand: Bosch
 Brand: Ryobi 
 
 
-[[Back|Handheld-Equipment]]
+[[Back to Handheld Equipment|Handheld-Equipment]]
+
+[[Next|Routers]]
