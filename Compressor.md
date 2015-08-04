@@ -4,7 +4,7 @@
 
 Brand: Husky Dual-Output Compressor, 2G110DP
 
-Manual location: [Virtual](http://www.homedepot.com/catalog/pdfImages/ab/abcb6400-ab07-4ef7-8b01-82276de3d6e7.pdf) and physical (Stationary Power Tools Binder, WS-13) <---need to print copy
+Manual location: [Virtual](http://www.homedepot.com/catalog/pdfImages/ab/abcb6400-ab07-4ef7-8b01-82276de3d6e7.pdf) and physical (Stationary Power Tools Binder, WS-13)
 
 
 **Before you start:**
