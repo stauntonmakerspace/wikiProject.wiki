@@ -20,4 +20,6 @@ Manual location: [Virtual](http://manuals.ryobitools.com/system/files/353/origin
 **People cleared to train:**
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Table-Saw]]
