@@ -1,12 +1,22 @@
-#WH-01	Air Nail Gun	Porter Cable
+#WH-01	Air Nail Gun (Pin Nailer)
+
+Brand: Porter Cable
+
+Model: PIN100
 
 
+#WH-02	Air Nail Gun (Brad Nailer)
 
-#WH-02	Air Nail Gun	Porter Cable
+Brand: Porter Cable
+
+Model: BN125A
 
 
+#WH-03	Air Nail Gun (Finish Nailer)
 
-#WH-03	Air Nail Gun	Porter Cable
+Brand: Porter Cable
+
+Model: FN250B
 
 
 [[Back to Handheld Equipment|Handheld-Equipment]]
