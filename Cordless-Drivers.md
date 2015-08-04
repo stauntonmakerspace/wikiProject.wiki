@@ -17,4 +17,4 @@ Brand: Milwaukee
 
 [[Back to Handheld Equipment|Handheld-Equipment]]
 
-[[Plate (Biscuit) Joiner|Joiner]]
+[[Next|Joiner]]
