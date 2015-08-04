@@ -12,4 +12,4 @@ Brand/Model: Makita, LXFD03
 
 [[Back to Handheld Equipment|Handheld-Equipment]]
 
-[[Cordless Drivers|Cordless Drivers]]
+[[Next|Cordless Drivers]]
