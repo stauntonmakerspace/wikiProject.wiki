@@ -27,5 +27,8 @@ Manual location: [Virtual](https://cdn2.ridgid.com/resources/media?countrycode=U
 
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Disc-Sander]]
+
 
