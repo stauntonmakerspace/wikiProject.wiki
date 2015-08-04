@@ -41,5 +41,5 @@ Manual location: [Virtual](http://cdn0.grizzly.com/manuals/g0555p_m.pdf) and phy
 
 [[Back to Stationary Equipment|Stationary-Equipment]]
 
-[[Next/Belt|Spindle-Sander]]
+[[Next|Spindle-Sander]]
 
