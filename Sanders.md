@@ -23,4 +23,6 @@ Brand/Model: Bosch
 Brand/Model: Dewalt	
 
 
-[[Back|Handheld-Equipment]]
+[[Back to Handheld Equipment|Handheld-Equipment]]
+
+[[Next|Saws]]
