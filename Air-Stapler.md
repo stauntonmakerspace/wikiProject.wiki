@@ -1,4 +1,6 @@
 #WH-04. Air Stapler	
 
 
-[[Back|Handheld-Equipment]]
+[[Back to Handheld Equipment|Handheld-Equipment]]
+
+[[Corded Drills|Corded Drills]]
