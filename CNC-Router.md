@@ -1,8 +1,8 @@
 #WS-17. CNC Router
 
-(picture?)
+![](http://www.stauntonmakerspace.com/img/portfolio/shapeoko.png)
 
-Brand:
+Brand: ShapeOko2 
 
 Manual location: Virtual and physical
 
