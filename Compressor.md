@@ -22,5 +22,7 @@ Manual location: [Virtual](http://www.homedepot.com/catalog/pdfImages/ab/abcb640
 Contains (links to Air Nail Guns, Air Staplers)???
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Vacuums]]
 
