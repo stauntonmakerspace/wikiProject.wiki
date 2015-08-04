@@ -1,5 +1,7 @@
 #WS-17. CNC Router
 
+(picture?)
+
 Brand:
 
 Manual location: Virtual and physical
@@ -17,4 +19,4 @@ Manual location: Virtual and physical
 **People cleared to train:**
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
