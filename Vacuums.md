@@ -1,6 +1,6 @@
 #WS-14. Vacuum
 
-(picture?)
+![](https://www.dropbox.com/s/pk60d5mrazor3dy/Vacuum%20-%20Craftsman.JPG?raw=1)
 
 Brand:  Craftsman, 113.177415 (6 gal) or 113.177420 (9 gal)
 
