@@ -50,5 +50,7 @@ Manual location: [Virtual](https://drive.google.com/open?id=0B0f947hi2Ebvd1Q3eXZ
 
 
 
-[[Back|Stationary-Equipment]]
 
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Floor Mount]]
