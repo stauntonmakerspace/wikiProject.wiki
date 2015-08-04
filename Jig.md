@@ -1,5 +1,7 @@
 #WS-16. Pocket Mortise Jig
 
+(picture?)
+
 Brand: Kreg
 
 Manual location: Virtual and physical (Stationary Power Tools Binder, WS-16)
@@ -17,5 +19,7 @@ Manual location: Virtual and physical (Stationary Power Tools Binder, WS-16)
 **People cleared to train:**
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|CNC Router]]
 
