@@ -4,7 +4,7 @@
 
 Brand: Bench Dog Pro Fence
 
-Manual location: [Virtual](http://benchdog.com/wp-content/uploads/2015/04/82_0004_05.pdf) and physical (none found, need to print and label)
+Manual location: [Virtual](http://benchdog.com/wp-content/uploads/2015/04/82_0004_05.pdf) and physical (Stationary Power Tools Binder, WS-03)
 
 
 **Before you start:**
