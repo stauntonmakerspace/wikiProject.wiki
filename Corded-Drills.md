@@ -17,4 +17,4 @@ Brand: Dewalt
 
 [[Back to Handheld Equipment|Handheld-Equipment]]
 
-[[Cordless Drills|Cordless Drills]]
+[[Next|Cordless Drills]]
