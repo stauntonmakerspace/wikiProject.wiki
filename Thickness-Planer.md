@@ -33,3 +33,5 @@ Manual location: Virtual and physical (Stationary Power Tools Binder, WS-02)
 
 
 [[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Router-Table]]
