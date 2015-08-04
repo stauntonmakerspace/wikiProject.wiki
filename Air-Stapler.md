@@ -3,4 +3,4 @@
 
 [[Back to Handheld Equipment|Handheld-Equipment]]
 
-[[Corded Drills|Corded Drills]]
+[[Next|Corded Drills]]
