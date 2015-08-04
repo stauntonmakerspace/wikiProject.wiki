@@ -1,6 +1,6 @@
 #WS-17. CNC Router
 
-![](http://www.stauntonmakerspace.com/img/portfolio/shapeoko.png)
+![](http://www.stauntonmakerspace.com/img/portfolio/shapeoko-thumbnail.png)
 
 Brand: ShapeOko2 
 
