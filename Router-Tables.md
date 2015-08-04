@@ -10,4 +10,6 @@ Brand/Model: Craftsman
 
 
 
-[[Back|Handheld-Equipment]]
+[[Back to Handheld Equipment|Handheld-Equipment]]
+
+[[Next|Sanders]]
