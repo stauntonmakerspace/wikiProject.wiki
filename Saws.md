@@ -8,7 +8,7 @@ Brand/Model: Skil
 
 #WH-34	Circular Saw	
 
-Brand/Model: Porter Cable	
+Brand/Model: Porter Cable 423MAG (Double Insulated)	
 
 #WH-35	Flush Cut Saw	
 
