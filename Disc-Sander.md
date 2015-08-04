@@ -20,5 +20,7 @@ Manual location: [Virtual](http://www.manualslib.com/manual/37630/Delta-31-695.h
 **People cleared to train:**
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Jointer]]
 
