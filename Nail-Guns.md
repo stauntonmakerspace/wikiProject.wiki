@@ -11,4 +11,4 @@
 
 [[Back to Handheld Equipment|Handheld-Equipment]]
 
-[[Air Stapler|Air Stapler]]
+[[Next|Air Stapler]]
