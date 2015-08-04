@@ -39,5 +39,7 @@ Manual location: [Virtual](http://cdn0.grizzly.com/manuals/g0555p_m.pdf) and phy
 **Other resources:**
 *The Bandsaw Book* by Lonnie Bird. (WS-04B? Label manual as WS-04A and this as B?)
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next/Belt|Spindle-Sander]]
 
