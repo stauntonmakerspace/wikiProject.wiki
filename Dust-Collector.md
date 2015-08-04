@@ -31,4 +31,5 @@ Manual location: virtual and physical (Stationary Power Tools Binder, WS-01)
 
 
 [[Back to Stationary Equipment|Stationary-Equipment]]
+
 [[Next|Thickness-Planer]]
