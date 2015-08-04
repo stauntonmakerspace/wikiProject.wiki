@@ -60,3 +60,5 @@ Feather-loc
 
 [[Back to Stationary Equipment|Stationary-Equipment]]
 
+[[Next|Bandsaw]]
+
