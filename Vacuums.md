@@ -1,5 +1,6 @@
 #WS-14. Vacuum
 
+(picture?)
 
 Brand:  Craftsman, 113.177415 (6 gal) or 113.177420 (9 gal)
 
@@ -19,6 +20,7 @@ Manual location: [Virtual](http://www.manualslib.com/download/376855/Craftsman-1
  
 #WS-15. Vacuum 
 
+(picture?)
 
 Brand: Shop Vac
 
@@ -38,4 +40,6 @@ Clean stream (washable) filter
 **People cleared to train:**
 
 
-[[Back|Stationary-Equipment]]
+[[Back to Stationary Equipment|Stationary-Equipment]]
+
+[[Next|Jig]]
