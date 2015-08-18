@@ -20,7 +20,7 @@ Manual location: [Virtual](http://www.manualslib.com/download/376855/Craftsman-1
  
 #WS-15. Vacuum 
 
-(picture?)
+![Shop Vac](https://www.dropbox.com/s/xb093uvbzlssgu6/Shop%20Vac.JPG?raw=1)
 
 Brand: Shop Vac
 
