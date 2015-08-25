@@ -4,7 +4,7 @@
 
 Brand: Bench Dog Pro Fence
 
-Manual location: [Virtual](http://benchdog.com/wp-content/uploads/2015/04/82_0004_05.pdf) and physical (Stationary Power Tools Binder, WS-03)
+Manual location: [Virtual](https://www.dropbox.com/s/xgzavj1kcnbttdq/WS-03%20Bench%20Dog%20Router%20Table.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-03)
 
 
 **Before you start:**
