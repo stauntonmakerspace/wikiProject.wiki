@@ -4,7 +4,7 @@
 
 Brand: Rigid EB44241
 
-Manual location: [Virtual](https://cdn2.ridgid.com/resources/media?countrycode=US&key=b1880e8c-c2f7-40fc-a52a-cbc425e8eb92&languagecode=en&type=document) and physical (Stationary Power Tools Binder, WS-05)
+Manual location: [Virtual](https://www.dropbox.com/s/ng2jkn3bek2kms7/WS-05%20Ridgid%20Oscillating%20Belt%20Spindle%20Sander%20EB4424.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-05)
 
 **Before you start:**
 
