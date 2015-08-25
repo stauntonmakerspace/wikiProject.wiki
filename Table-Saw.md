@@ -4,7 +4,7 @@
 
 Brand: Crafstman 152.221140
 
-Manual location: [Virtual](http://www.manualslib.com/manual/493877/Craftsman-152-221140.html) and physical (Stationary Power Tools Binder, WS-12)
+Manual location: [Virtual](https://www.dropbox.com/s/thx35ev8oi6ni5z/WS-12%20Craftsman%20Table%20Saw%20152221140_owners_manual.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-12)
 
 **Before you start:**
 
