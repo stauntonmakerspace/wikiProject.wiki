@@ -15,6 +15,7 @@ Presently the best tool for using the Shapeoko is [Easel](http://easel.inventabl
 If you are on **Linux**, you can use follow the [First Job Instructions](http://docs.shapeoko.com/firstjob.html) on the Shapeoko wiki page. It's a little more involved, but you are step closer to doing 3d carving over just stencil cutting.
 
 **Before you start:**
+
 1. Make sure the white power strip is powered off.
 1. Know your [Material](http://www.shapeoko.com/wiki/index.php/Materials)!  Hard wood like oak is vastly different than plastic.   
 1. Know the depth of your material. Do not carve up the waste board.  There are metal screw sockets throughout that board.
@@ -23,15 +24,18 @@ If you are on **Linux**, you can use follow the [First Job Instructions](http://
 1. Plan for your time.  Unlike the 3D printers, the Shapeoko MUST BE SUPERVISED.
 
 **When you’re done:**
+
 1. Remove the bit and put it back in it's case.
 1. Vacuum up the area.
 1. Rejoice in your excellence.
 
 **People cleared to use:**
+
 1. Dan Funk
 1. Alex Herron
 
 **People cleared to train:**
+
 1. Dan Funk
 1. Alex Herron
 
