@@ -4,7 +4,7 @@
 
 Brand:  Craftsman, 113.177415 (6 gal) or 113.177420 (9 gal)
 
-Manual location: [Virtual](http://www.manualslib.com/download/376855/Craftsman-17741-6-Gal-Wet-Dry-Vac.html) and physical (Stationary Power Tools Binder, WS-14)
+Manual location: [Virtual](https://www.dropbox.com/s/0z8kfv4b6thtmzp/WS-14%20Craftsman%20Vacuum.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-14)
 
 
 **Before you start:**
