@@ -4,7 +4,7 @@
 
 Brand: Delta 31-695
 
-Manual location: [Virtual](http://www.manualslib.com/manual/37630/Delta-31-695.html) and physical (Stationary Power Tools Binder, WS-06)
+Manual location: [Virtual](https://www.dropbox.com/s/5e0yc2rxwspaiz9/WS-06%20Delta%20Disc%20Sander%2031-695.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-06)
 
 **Before you start:**
 
