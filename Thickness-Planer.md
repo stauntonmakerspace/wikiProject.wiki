@@ -5,7 +5,7 @@
 Brand: Jet 16" Jet JWP-16OS Planer (Shendian Electric PS-018)
 
 
-Manual location: Virtual and physical (Stationary Power Tools Binder, WS-02)
+Manual location: [Virtual](https://www.dropbox.com/s/cwtqv3dzrv8v5jl/WS-02%20Jet%20JWP-16OS%20Planer.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-02)
 
 
 **Before you start:**
