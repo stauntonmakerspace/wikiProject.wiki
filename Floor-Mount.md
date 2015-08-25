@@ -4,7 +4,7 @@
 
 Brand: Ridgid DP15501
 
-Manual location: [Virtual](http://powertool.manualsonline.com/manuals/mfg/ridgid/dp15501.html) and physical (Stationary Power Tools Binder, WS-10)
+Manual location: [Virtual](https://www.dropbox.com/s/la9c5zhs2u28is7/WS-10%20Rigid%20Drill%20Press%20DP15501.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-10)
 
 **Before you start:**
 
