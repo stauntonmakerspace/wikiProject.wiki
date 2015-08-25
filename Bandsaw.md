@@ -4,7 +4,7 @@
 
 Brand: Grizzly G0555
 
-Manual location: [Virtual](http://cdn0.grizzly.com/manuals/g0555p_m.pdf) and physical
+Manual location: [Virtual](https://www.dropbox.com/s/org1bha46gv697o/WS-04%20g0555p_m.pdf?dl=0) and physical
 (Stationary Power Tools Binder, WS-04)
 
 **Before you start:**
