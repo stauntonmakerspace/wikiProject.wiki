@@ -5,7 +5,7 @@
 
 Brand: Ryobi DP102L, 10"
 
-Manual location: [Virtual](http://manuals.ryobitools.com/system/files/353/original/DP102L_641_eng.pdf?2011) and physical (Stationary Power Tools Binder, WS-11)
+Manual location: [Virtual](https://www.dropbox.com/s/4qry2dssj1mb1jo/WS-11%20Ryobi%20Drill%20Press%20Bench%20Mount.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-11)
 
 
 **Before you start:**
