@@ -4,7 +4,7 @@
 
 Brand: Hitachi C 12FDH
 
-Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LDH_OM.pdf ) and physical (Stationary Power Tools Binder, WS-08)
+Manual location: [Virtual](https://www.dropbox.com/s/l58777welkf5l8t/WS-08%20Hitachi%20Compound%20Miter%20Saw__C12FDH_.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-08)
 
 
 
@@ -34,7 +34,7 @@ Manual location: [Virtual](http://www.hitachipowertools.com/PDF/All/C12FDH_C12LD
 
 Brand: DeWalt DW718 12” Double Bevel Sliding Compound Miter Saw
 
-Manual location: [Virtual](https://drive.google.com/open?id=0B0f947hi2Ebvd1Q3eXZnMlROazg ) and physical (Stationary Power Tools Binder, WS-09)
+Manual location: [Virtual](https://www.dropbox.com/s/4w88qel0kcdlkcm/WS-09%20DeWalt%20Compound%20Miter%20Saw%20DW718.pdf?dl=0) and physical (Stationary Power Tools Binder, WS-09)
 
 
 **Before you start:**
