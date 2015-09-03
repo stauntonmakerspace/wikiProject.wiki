@@ -1,5 +1,7 @@
 #MakerBot Replicator 2
 
+[Link to time-lapse video of 3D Print](https://youtu.be/ZKVRjy2V0Rk)
+
 From your computer, download [Makerbot Desktop](http://www.makerbot.com/desktop). 
 
 1. Make sure correct device is selected (Replicator 2).
