@@ -40,6 +40,6 @@ If you are on **Linux**, you can use follow the [First Job Instructions](http://
 1. Alex Herron
 
 
-<video src="https://youtu.be/s-MDqbVpDJU" width="320" height="200" controls preload></video>
+[Link to time-lapse video of Shapeoko carving](https://youtu.be/s-MDqbVpDJU)
 
 [[Back to Stationary Equipment|Stationary-Equipment]]
