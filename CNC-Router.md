@@ -40,6 +40,6 @@ If you are on **Linux**, you can use follow the [First Job Instructions](http://
 1. Alex Herron
 
 
-<video src="https://www.dropbox.com/s/vxaz0cjabekn582/Shapeoko%20CNC%20Router%20Time%20Lapse.MOV?raw=1" width="320" height="200" controls preload></video>
+<video src="https://youtu.be/s-MDqbVpDJU" width="320" height="200" controls preload></video>
 
 [[Back to Stationary Equipment|Stationary-Equipment]]
