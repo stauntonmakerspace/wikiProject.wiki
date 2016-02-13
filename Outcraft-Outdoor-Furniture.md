@@ -13,6 +13,8 @@ The initial design for the Staunton Makerspace outdoor furniture was developed b
 
 [[Jigs|Jigs]]
 
+[[Fixtures|Fixtures]]
+
 ***
 
 [[Back to Projects|Projects]]
