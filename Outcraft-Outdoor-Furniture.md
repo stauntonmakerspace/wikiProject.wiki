@@ -1,6 +1,6 @@
 # Overview
 
 # Pieces
-Chair & Rocking Chair
-Bench, Rocking Bench & Swing
-Table
+* Chair & Rocking Chair
+* Bench, Rocking Bench & Swing
+* Table
