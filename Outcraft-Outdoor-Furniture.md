@@ -1,9 +1,15 @@
-# Overview
+## Overview
 
-# Pieces
-* [[Chair & Rocking Chair|Chair & Rocking Chair]]
-* [[Bench, Rocking Bench & Swing|Bench, Rocking Bench & Swing]]
-* [[Table|Table]]
+## Pieces
+[[Chair & Rocking Chair|Chair & Rocking Chair]]
+
+[[Bench, Rocking Bench & Swing|Bench, Rocking Bench & Swing]]
+
+[[Table|Table]]
+## Templates & Jigs
+[[Templates|Templates]]
+
+[[Jigs|Jigs]]
 
 ***
 
