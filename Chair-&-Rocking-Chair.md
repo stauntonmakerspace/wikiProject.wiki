@@ -1,5 +1,14 @@
 ## Overview
+The chair and rocking chair are identical in construction with the only difference being the addition of the rockers.
 
+[[Raw Materials|Chair/Rocking Chair Raw Materials]]
+
+[[Bill-of-Materials|Chair/Rocking Chair Bill-of-Materials]]
+
+[[Assembly|Chair/Rocking Chair Assembly]]
+
+The raw material order for a single chair and rocking chair with approximate price are presented below.  The raw material order for two chairs and two rocking chair with approximate price is presented as well, there is a slight cost savings if longer boards are ordered and cut as needed for each chair.
+ 
 ## Raw Materials Needed per Chair
 ### Wood
 ##### Single Chair
