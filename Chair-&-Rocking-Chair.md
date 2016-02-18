@@ -12,7 +12,7 @@
 |Qty|Board|Length|Notes|
 |:---:|:---:|:---:|---|
 |1|2x8|10'|Will be used to cut the rockers.  Actually only need 8' board, 10' is shortest Virginia Frame carries|
-###### Cost
+###### Single Chair Wood Cost
 02/16/2016 quote from Virginia Frame: $62.00
 
 ##### Set of Two Chairs
