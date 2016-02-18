@@ -1,4 +1,3 @@
-***
 [[Back to Chair & Rocking Chair|Chair & Rocking Chair]]
 ***
 ## Overview
