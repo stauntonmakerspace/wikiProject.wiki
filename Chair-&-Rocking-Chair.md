@@ -12,6 +12,8 @@
 |Qty|Board|Length|Notes|
 |:---:|:---:|:---:|---|
 |1|2x8|10'|Will be used to cut the rockers.  Actually only need 8' board, 10' is shortest Virginia Frame carries|
+###### Cost
+02/16/2016 quote from Virginia Frame: $62.00
 
 ##### Set of Two Chairs
 |Qty|Board|Length|Notes|
@@ -25,8 +27,8 @@
 |1|2x8|16'|Cut into 8' lengths and use for each chair as described in the single chair notes.|
 ### Hardware
 ##### Single Chair
-* ~60 square drive stainless steel screws...#8x1-5/8" (Lowes)
-* ~10 square drive stainless steel screws...#10x2"(lowes)
+* ~60 square drive stainless steel screws...#8x1-5/8"
+* ~10 square drive stainless steel screws...#10x2"
 * two 5/16x4" carriage bolts...each with washer, lock washer, and nut.
 * two 5/16x3.5" carriage bolts...each with washer, lock washer, and nut.
 
