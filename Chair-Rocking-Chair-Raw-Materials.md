@@ -41,7 +41,3 @@ The raw material order for a single chair and rocking chair with approximate pri
 [[Back to Chair & Rocking Chair|Chair & Rocking Chair]]
 
 [[Back to Outcraft Outdoor Furniture|Outcraft Outdoor Furniture]]
-
-[[Back to Projects|Projects]]
-
-[[Back to Home|Home]]
