@@ -34,6 +34,11 @@
 |1|Chair Slat #24|N||
 |1|Chair Slat #25|N||
 |1|Chair Slat #26|N||
+|1|Bottom Chair Slat|N||
+|2|Back Support|Y||
+|2|Bottom Support|Y||
+|1|Front Cross Support|Y||
+|1|Back Cross Support|Y||
 |2|Front legs|Y||
 |2|Rear legs|Y|| 
 
@@ -43,7 +48,7 @@
 |2|Rockers|N||
 |2|Modified front legs|N*||
 |2|Modified rear legs|N*||
-* Dado cut was used during initial construction
+\* Dado cut was used during initial construction
 
 ***
 [[Back to Chair & Rocking Chair|Chair & Rocking Chair]]
