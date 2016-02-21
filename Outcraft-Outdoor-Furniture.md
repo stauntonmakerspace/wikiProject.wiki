@@ -1,5 +1,3 @@
-[[Back to Projects|Projects]]
-***
 ## Overview
 ### Roots
 The initial design for the Staunton Makerspace outdoor furniture was developed by the owners of Outcraft Outdoor Living Products, who started producing this line of furniture in 1988.  The furniture was designed by the company's founders: Scott Hendrix, an industrial designer and Fred McGann, a landscape architect and artist.  Scott, Fred, and Fred's wife Cathy successfully ran the company for several years out of a shop in Waynesboro.  After the partnership was amiably dissolved in the 90's, Scott continued to occasionally produce and sell the furniture from his home shop.  In 2015, Scott donated all materials associated with the making of this furniture to the Staunton Makerspace so its members could use as they see fit.  At that time, the Staunton Makerspace also agreed to not hold Outcraft or its prior owners liable for anything resulting from the making of the furniture or the use of the fixtures, templates and jigs donated.
@@ -18,9 +16,3 @@ All wood material lists and prices presented will be based on ordering from Virg
 [[Jigs|Jigs]]
 
 [[Fixtures|Fixtures]]
-
-***
-
-[[Back to Projects|Projects]]
-
-[[Back to Home|Home]]
