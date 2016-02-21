@@ -11,13 +11,13 @@ In order to make any of the pieces linked to below, you must be qualified on the
 * [[Table Saw|Table-Saw]]
 * [[Compound Miter Saw|Compound Miter Saws]]
 * [[Bandsaw|Bandsaw]]
-* Circular Saw
-* Drill Press
-* Hand Drill
-* Hand Sander
+* [[Circular Saw|Saws]] 
+* [[Drill Press, Floor Mount|Floor Mount]]
+* [[Hand Sander|Sanders]]
+* [[Cordless Drills|Cordless Drills]]
 * [[Sander, Disc/Belt|Disc-Sander]]
 * [[Sander, Spindle/Belt|Spindle-Sander]]
-* [[Vacuums|Vacuums]]
+* [[Vacuum|Vacuums]]
 
 #### Optional
 * [[Thickness Planer|Thickness-Planer]]
