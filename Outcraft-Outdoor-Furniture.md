@@ -7,18 +7,23 @@ All wood material lists and prices presented will be based on ordering from Virg
 ### Equipment
 In order to make any of the pieces linked to below, you must be qualified on the following equipment:
 * [[Dust Collector|Dust-Collector]]
-* Table Saw
-* Cut-off Saw
-* Band Saw
+* [[Router Table|Router-Table]]
+* [[Table Saw|Table-Saw]]
+* [[Compound Miter Saw|Compound Miter Saws]]
+* [[Bandsaw|Bandsaw]]
 * Circular Saw
 * Drill Press
 * Hand Drill
 * Hand Sander
-* Belt Sander
-* Oscillating Sander
+* [[Sander, Disc/Belt|Disc-Sander]]
+* [[Sander, Spindle/Belt|Spindle-Sander]]
+* [[Vacuums|Vacuums]]
 
 #### Optional
-* Planer
+* [[Thickness Planer|Thickness-Planer]]
+
+### Dust Mask
+The suggested lumber used in the construction on the Outcraft Outdoor Furniture is pressure treated and contains chemicals which may be harmful to your respiratory system.  The use of dust masks is highly recommended.
 
 ## Pieces
 [[Chair & Rocking Chair|Chair & Rocking Chair]]
