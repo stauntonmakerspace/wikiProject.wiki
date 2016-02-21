@@ -6,6 +6,7 @@ All wood material lists and prices presented will be based on ordering from Virg
 
 ### Equipment
 In order to make any of the pieces linked to below, you must be qualified on the following equipment:
+* [[Dust Collector|Dust-Collector]]
 * Table Saw
 * Cut-off Saw
 * Band Saw
