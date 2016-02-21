@@ -4,6 +4,21 @@ The initial design for the Staunton Makerspace outdoor furniture was developed b
 ### Material
 All wood material lists and prices presented will be based on ordering from Virginia Frame, who was used by Outcraft.  Scott noted that the quality of the wood from Virginia Frame was worth the marginal extra cost.  Virginia Frame's pressure treated lumber is C & Btr grade fir 2x4's & 6's and #1 DSS structural grade for 2x8's, 10s & 12's, which is a higher grade than you usually find at big box stores. 
 
+### Equipment
+In order to make any of the pieces linked to below, you must be qualified on the following equipment:
+* Table Saw
+* Cut-off Saw
+* Band Saw
+* Circular Saw
+* Drill Press
+* Hand Drill
+* Hand Sander
+* Belt Sander
+* Oscillating Sander
+
+#### Optional
+* Planer
+
 ## Pieces
 [[Chair & Rocking Chair|Chair & Rocking Chair]]
 
