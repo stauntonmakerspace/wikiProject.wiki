@@ -2,6 +2,9 @@
 ***
 ## Overview
 The chair and rocking chair are identical in construction with the only difference being the addition of the rockers.
+### Chair
+### Rocking Chair
+![Rocking Chair](https://github.com/stauntonmakerspace/wikiProject/blob/master/RockingChair.jpg)
 
 [[Raw Materials|Chair/Rocking Chair Raw Materials]]
 
