@@ -15,7 +15,3 @@ The chair and rocking chair are identical in construction with the only differen
 ***
 
 [[Back to Outcraft Outdoor Furniture|Outcraft Outdoor Furniture]]
-
-[[Back to Projects|Projects]]
-
-[[Back to Home|Home]]
