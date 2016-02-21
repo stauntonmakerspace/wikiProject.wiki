@@ -8,7 +8,7 @@ The chair and rocking chair are similar in construction with the only difference
 
 [[Raw Materials|Chair/Rocking Chair Raw Materials]]
 
-[[Bill-of-Materials|Chair/Rocking Chair Bill-of-Materials]]
+[[Bill-of-Materials|Chair & Rocking Chair Bill-of-Materials]]
 
 [[Part Construction|Chair/Rocking Chair Part Construction]]
 
