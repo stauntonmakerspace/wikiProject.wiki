@@ -1,7 +1,8 @@
 [[Back to Chair & Rocking Chair Bill of Materials|Chair & Rocking Chair Bill of Materials]]
 ***
 ## Overview
-
+### Image
+![Chair & Rocking Chair Front Cross Support](https://github.com/stauntonmakerspace/wikiProject/blob/master/ChairFrontCrossSupport.png)
 
 ***
 [[Back to Chair & Rocking Chair Bill of Materials|Chair & Rocking Chair Bill of Materials]]
