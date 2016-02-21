@@ -28,6 +28,8 @@ The raw material order for a single chair and rocking chair with approximate pri
 |Qty|Board|Length|Notes|
 |:---:|:---:|:---:|---|
 |1|2x8|16'|Cut into 8' lengths and use for each chair as described in the single chair notes.|
+###### Single Chair Wood Cost
+02/18/2016 quote from Virginia Frame: $113.00
 ### Hardware
 ##### Single Chair
 * ~60 square drive stainless steel screws...#8x1-5/8"
