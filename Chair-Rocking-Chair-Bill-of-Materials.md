@@ -37,7 +37,7 @@
 |1|Bottom Chair Slat|N||
 |2|Back Support|Y||
 |2|Bottom Support|Y||
-|1|Front Cross Support|Y||
+|1|[[Front Cross Support|Chair & Rocking Chair Front Cross Support]]|Y||
 |1|Back Cross Support|Y||
 |2|Front legs|Y||
 |2|Rear legs|Y|| 
