@@ -11,6 +11,7 @@ The raw material order for a single chair and rocking chair with approximate pri
 |2|2x6|8'|One will be sliced up for slats.  It should have tight grain on the 1.5" edge of the board. The other will be used for making legs.|
 |1|1x6|10'|Used for cutting two arms, head and bottom pieces, and one rear cross brace.  Actually only need 8' board, 10' is shortest Virginia Frame carries| 
 |1|5/4x6|12'|Will be converted to back and bottom supports.|
+|1|2x4|8'|Used for front cross-support piece.  Only ~26" needed.|
 ###### Add for Single Rocking Chair
 |Qty|Board|Length|Notes|
 |:---:|:---:|:---:|---|
@@ -24,6 +25,7 @@ The raw material order for a single chair and rocking chair with approximate pri
 |2|2x6|16'|Cut into 8' lengths and use for each chair as described in the single chair notes.|
 |1|1x6|16'|Cut into 8' lengths and use for each chair as described in the single chair notes.|
 |2|5/4x6|12'|One board per chair will be used as described in the single chair notes.|
+|1|2x4|8'|Used for front cross-support piece.  Only ~52" needed.|
 ###### Add for Set of Two Rocking Chairs
 |Qty|Board|Length|Notes|
 |:---:|:---:|:---:|---|
