@@ -37,3 +37,9 @@ The suggested lumber used in the construction on the Outcraft Outdoor Furniture 
 [[Jigs|Jigs]]
 
 [[Fixtures|Fixtures]]
+
+## To Do List
+### Improved slat production
+* cross-cut sled
+* 1/2" feeder
+* hole drill jig?
